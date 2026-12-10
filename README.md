@@ -231,8 +231,16 @@ Listed rather than silently omitted:
 
 ## Citation
 
+If you use this code or data, please cite the paper:
+
+> Xiaoyu Liu, Peng Gong, Chenli Liu, George M. Church, & Yu YoSean Wang (2026).
+> AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized
+> Interface Energy Filtering of AlphaFold3-Predicted Complex. bioRxiv.
+> https://doi.org/10.1101/2026.08.16.745116 (v2)
+
 Machine-readable metadata are in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
-Add the Zenodo DOI to both after the first deposit.
+
+Processed structures archive (`AFilter_structures_v1.0.0.zip`): <https://doi.org/10.5281/zenodo.25050507>
 
 ## Contact
 

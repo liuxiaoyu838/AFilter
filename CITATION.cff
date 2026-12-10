@@ -25,6 +25,10 @@ authors:
 version: 1.0.0
 license: MIT
 license-url: "https://opensource.org/licenses/MIT"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25050507
+    description: "Zenodo archive of the processed structures (AFilter_structures_v1.0.0.zip)"
 keywords:
   - AlphaFold3
   - antibody
