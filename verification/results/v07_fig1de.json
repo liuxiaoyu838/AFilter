@@ -1,0 +1,105 @@
+{
+ "vhh": {
+  "HCDR1": {
+   "n_failed": 583,
+   "n_successful": 386,
+   "median_failed": 0.82,
+   "median_successful": 0.67,
+   "median_shift": 0.15,
+   "p": 0.0003679006052998011,
+   "rank_biserial": 0.14
+  },
+  "HCDR2": {
+   "n_failed": 583,
+   "n_successful": 386,
+   "median_failed": 0.54,
+   "median_successful": 0.47,
+   "median_shift": 0.07,
+   "p": 1.5345308211403107e-07,
+   "rank_biserial": 0.2
+  },
+  "HCDR3": {
+   "n_failed": 583,
+   "n_successful": 386,
+   "median_failed": 2.86,
+   "median_successful": 0.78,
+   "median_shift": 2.08,
+   "p": 1.8580062210623123e-76,
+   "rank_biserial": 0.7
+  },
+  "antigen_interface": {
+   "n_failed": 628,
+   "n_successful": 386,
+   "median_failed": 0.68,
+   "median_successful": 0.48,
+   "median_shift": 0.2,
+   "p": 7.08667128812409e-14,
+   "rank_biserial": 0.28
+  }
+ },
+ "vhvl": {
+  "HCDR1": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 0.41,
+   "median_successful": 0.33,
+   "median_shift": 0.09,
+   "p": 4.1917340830849905e-19,
+   "rank_biserial": 0.26
+  },
+  "HCDR2": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 0.45,
+   "median_successful": 0.36,
+   "median_shift": 0.09,
+   "p": 4.9304326095222044e-17,
+   "rank_biserial": 0.24
+  },
+  "HCDR3": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 2.2,
+   "median_successful": 0.86,
+   "median_shift": 1.33,
+   "p": 2.6512768031157846e-67,
+   "rank_biserial": 0.51
+  },
+  "LCDR1": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 0.35,
+   "median_successful": 0.31,
+   "median_shift": 0.04,
+   "p": 7.772124632526922e-10,
+   "rank_biserial": 0.18
+  },
+  "LCDR2": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 0.29,
+   "median_successful": 0.27,
+   "median_shift": 0.02,
+   "p": 2.7510569225249892e-08,
+   "rank_biserial": 0.16
+  },
+  "LCDR3": {
+   "n_failed": 971,
+   "n_successful": 655,
+   "median_failed": 0.67,
+   "median_successful": 0.5,
+   "median_shift": 0.17,
+   "p": 2.7446731930881514e-24,
+   "rank_biserial": 0.3
+  },
+  "antigen_interface": {
+   "n_failed": 1007,
+   "n_successful": 664,
+   "median_failed": 0.78,
+   "median_successful": 0.55,
+   "median_shift": 0.23,
+   "p": 7.036075077484604e-37,
+   "rank_biserial": 0.37
+  }
+ }
+}

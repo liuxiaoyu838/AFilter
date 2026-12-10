@@ -1,0 +1,32 @@
+{
+ "k13_31r": {
+  "conformation": "fold_k13_31r_2_model_3",
+  "target": "rat Kv1.4 P15385",
+  "stated_range": "13-37",
+  "residues_implied_by_range": 25,
+  "stated_sequence_length": 24,
+  "modelled_chain_C_length": 24,
+  "sequence_matches": true,
+  "range_matches_sequence": false
+ },
+ "k65_351": {
+  "conformation": "fold_k65_351_3_model_2",
+  "target": "rat Caspr P97846",
+  "stated_range": "1308-1381",
+  "residues_implied_by_range": 74,
+  "stated_sequence_length": 74,
+  "modelled_chain_C_length": 74,
+  "sequence_matches": true,
+  "range_matches_sequence": true
+ },
+ "k89_34r": {
+  "conformation": "fold_k89_34r_1_model_1",
+  "target": "rat Kv2.1 P15387",
+  "stated_range": "837-853",
+  "residues_implied_by_range": 17,
+  "stated_sequence_length": 17,
+  "modelled_chain_C_length": 17,
+  "sequence_matches": true,
+  "range_matches_sequence": true
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "7unz": {
+  "label": "False case 1",
+  "file": "false_-21.9_relax_7unz_Abseq1-120---Agseq121-385_AlphaFold3_5556.csv",
+  "relaxed": true,
+  "contact_rows": 28,
+  "hbond_sum_of_column": 3,
+  "hbond_from_text": 0,
+  "rows_containing_a_hbond": 3,
+  "salt_bridges_from_text": 0,
+  "pi_from_text": 0,
+  "published": {
+   "contacts": 28,
+   "hbond": 3,
+   "salt": 0,
+   "pi": 0
+  }
+ },
+ "7voa": {
+  "label": "False case 2",
+  "file": "false_-59.5_relax_7voa_Abseq1-128---Agseq129-324_AlphaFold3_9441.csv",
+  "relaxed": true,
+  "contact_rows": 75,
+  "hbond_sum_of_column": 12,
+  "hbond_from_text": 0,
+  "rows_containing_a_hbond": 9,
+  "salt_bridges_from_text": 0,
+  "pi_from_text": 0,
+  "published": {
+   "contacts": 75,
+   "hbond": 10,
+   "salt": 0,
+   "pi": 0
+  }
+ },
+ "7a4y": {
+  "label": "True case 1",
+  "file": "true_-17.1_relax_7a4y_Abseq1-116---Agseq117-174_SAbDab_2402.csv",
+  "relaxed": true,
+  "contact_rows": 46,
+  "hbond_sum_of_column": 12,
+  "hbond_from_text": 0,
+  "rows_containing_a_hbond": 11,
+  "salt_bridges_from_text": 1,
+  "pi_from_text": 0,
+  "published": {
+   "contacts": 46,
+   "hbond": 12,
+   "salt": 1,
+   "pi": 0
+  }
+ },
+ "8s0l": {
+  "label": "True case 2",
+  "file": "true_-71.6_relax_8s0l_Abseq1-128---Agseq129-503_AlphaFold3_6397.csv",
+  "relaxed": true,
+  "contact_rows": 86,
+  "hbond_sum_of_column": 16,
+  "hbond_from_text": 0,
+  "rows_containing_a_hbond": 15,
+  "salt_bridges_from_text": 3,
+  "pi_from_text": 0,
+  "published": {
+   "contacts": 86,
+   "hbond": 16,
+   "salt": 3,
+   "pi": 0
+  }
+ }
+}

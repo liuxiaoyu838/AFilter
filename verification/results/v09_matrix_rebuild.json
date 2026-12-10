@@ -1,0 +1,24 @@
+{
+ "vhh": {
+  "cells": 52740,
+  "pct_match_total": 100.0,
+  "pct_match_avg": 22.488,
+  "worst_abs_diff_vs_total": 4.87709485241794e-07,
+  "rows_without_energy_tables": 0,
+  "features": 36,
+  "cells_where_avg_differs_from_total": 43337,
+  "pct_of_those_matching_total": 100.0,
+  "pct_of_those_matching_avg": 5.67
+ },
+ "vhvl": {
+  "cells": 94320,
+  "pct_match_total": 100.0,
+  "pct_match_avg": 22.1,
+  "worst_abs_diff_vs_total": 4.991126161257853e-07,
+  "rows_without_energy_tables": 0,
+  "features": 36,
+  "cells_where_avg_differs_from_total": 77502,
+  "pct_of_those_matching_total": 100.0,
+  "pct_of_those_matching_avg": 5.196
+ }
+}

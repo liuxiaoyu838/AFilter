@@ -1,0 +1,30 @@
+{
+ "raw_rows": 19219,
+ "raw_unique_pdb": 9780,
+ "non_redundant_entries": 3245,
+ "non_redundant_lines": 3246,
+ "new_sabdab_rows": 2666,
+ "new_sabdab_pdbs": 1473,
+ "rcsb_true_1_entries": 1473,
+ "rcsb_true_1_lines": 1474,
+ "rcsb_true_2_entries": 1458,
+ "rcsb_true_2_lines": 1459,
+ "reproduced_pdbs": 1469,
+ "reproduced_and_archived": 1469,
+ "false_positives": [],
+ "n_false_positives": 0,
+ "missed": [
+  "5.00E+94",
+  "6.00E+56",
+  "7.00E+53",
+  "7.00E+72"
+ ],
+ "n_missed": 4,
+ "scientific_notation_ids": [
+  "5.00E+94",
+  "6.00E+56",
+  "7.00E+53",
+  "7.00E+72"
+ ],
+ "antigen_rule": "at least one component of antigen_type is protein or peptide"
+}

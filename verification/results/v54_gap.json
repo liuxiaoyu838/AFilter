@@ -1,0 +1,114 @@
+{
+ "vhh": {
+  "paper": {
+   "afilter": 97.84,
+   "iptm": 82.73
+  },
+  "cells": {
+   "E_all_T_fixed_L_dep": 97.24,
+   "E_all_T_tuned_L_dep": 97.24,
+   "E_all_T_tuned_L_retrain": 91.86,
+   "E_af3_T_fixed_L_dep": 96.27,
+   "E_af3_T_tuned_L_dep": 96.27,
+   "E_af3_T_tuned_L_retrain": 87.9,
+   "iptm_all_fixed": 83.02,
+   "iptm_all_tuned": 69.53,
+   "iptm_af3_fixed": 89.64,
+   "iptm_af3_tuned": 94.48
+  },
+  "mechanism": {
+   "tpr_on_experimental_positives": 59.7,
+   "tpr_on_af3_positives": 77.9,
+   "n_experimental_positives": 62,
+   "n_af3_positives": 77
+  },
+  "steps": [
+   {
+    "step": "published corner (E=all, T=0.8, L=deployed)",
+    "afilter": 97.24,
+    "iptm": 83.02,
+    "gap": 14.22
+   },
+   {
+    "step": "T only: give ipTM the same TPR>=0.90 rule",
+    "afilter": 97.24,
+    "iptm": 69.53,
+    "gap": 27.71
+   },
+   {
+    "step": "E only: AF3 predictions only, T back to 0.8",
+    "afilter": 96.27,
+    "iptm": 89.64,
+    "gap": 6.63
+   },
+   {
+    "step": "L only: retrain AFilter, entries held out",
+    "afilter": 91.86,
+    "iptm": 83.02,
+    "gap": 8.84
+   },
+   {
+    "step": "all three together",
+    "afilter": 87.9,
+    "iptm": 94.48,
+    "gap": -6.58
+   }
+  ]
+ },
+ "vhvl": {
+  "paper": {
+   "afilter": 92.52,
+   "iptm": 79.44
+  },
+  "cells": {
+   "E_all_T_fixed_L_dep": 91.89,
+   "E_all_T_tuned_L_dep": 91.89,
+   "E_all_T_tuned_L_retrain": 90.1,
+   "E_af3_T_fixed_L_dep": 88.62,
+   "E_af3_T_tuned_L_dep": 88.62,
+   "E_af3_T_tuned_L_retrain": 81.36,
+   "iptm_all_fixed": 80.51,
+   "iptm_all_tuned": 56.96,
+   "iptm_af3_fixed": 88.49,
+   "iptm_af3_tuned": 89.06
+  },
+  "mechanism": {
+   "tpr_on_experimental_positives": 60.7,
+   "tpr_on_af3_positives": 66.0,
+   "n_experimental_positives": 117,
+   "n_af3_positives": 97
+  },
+  "steps": [
+   {
+    "step": "published corner (E=all, T=0.8, L=deployed)",
+    "afilter": 91.89,
+    "iptm": 80.51,
+    "gap": 11.38
+   },
+   {
+    "step": "T only: give ipTM the same TPR>=0.90 rule",
+    "afilter": 91.89,
+    "iptm": 56.96,
+    "gap": 34.93
+   },
+   {
+    "step": "E only: AF3 predictions only, T back to 0.8",
+    "afilter": 88.62,
+    "iptm": 88.49,
+    "gap": 0.13
+   },
+   {
+    "step": "L only: retrain AFilter, entries held out",
+    "afilter": 90.1,
+    "iptm": 80.51,
+    "gap": 9.59
+   },
+   {
+    "step": "all three together",
+    "afilter": 81.36,
+    "iptm": 89.06,
+    "gap": -7.7
+   }
+  ]
+ }
+}

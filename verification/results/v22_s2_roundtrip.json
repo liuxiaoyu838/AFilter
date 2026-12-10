@@ -1,0 +1,24 @@
+{
+ "vhh": {
+  "structures": 1509,
+  "identical": 1509,
+  "pct_identical": 100.0,
+  "max_heavy_atom_deviation_A": 0.0,
+  "hydrogens_removed": 4279609,
+  "hydrogens_rebuilt": 4279609,
+  "mismatches": [],
+  "n_mismatches": 0,
+  "errors": 0
+ },
+ "vhvl": {
+  "structures": 2722,
+  "identical": 2722,
+  "pct_identical": 100.0,
+  "max_heavy_atom_deviation_A": 0.0,
+  "hydrogens_removed": 10869413,
+  "hydrogens_rebuilt": 10869413,
+  "mismatches": [],
+  "n_mismatches": 0,
+  "errors": 0
+ }
+}

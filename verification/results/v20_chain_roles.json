@@ -1,0 +1,16 @@
+{
+ "vhh": {
+  "structures": 1509,
+  "assigned": 1509
+ },
+ "vhvl": {
+  "structures": 2722,
+  "assigned": 2722
+ },
+ "how": {
+  "residue_range": 2425,
+  "chain_length": 1806
+ },
+ "failures": [],
+ "n_failures": 0
+}

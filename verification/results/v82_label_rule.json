@@ -1,0 +1,46 @@
+{
+ "vhh": {
+  "predictions": 1170,
+  "matrix_rows": 1465,
+  "matrix_af3_rows": 1126,
+  "AND": {
+   "correct": 430,
+   "incorrect": 696,
+   "excluded": 44,
+   "kept": 1126,
+   "reproduces_matrix": true
+  },
+  "OR": {
+   "correct": 430,
+   "incorrect": 726,
+   "excluded": 14,
+   "kept": 1156,
+   "reproduces_matrix": false
+  },
+  "sabdab_rows": 270,
+  "heldout_rows": 69
+ },
+ "vhvl": {
+  "predictions": 1830,
+  "matrix_rows": 2620,
+  "matrix_af3_rows": 1728,
+  "AND": {
+   "correct": 685,
+   "incorrect": 1043,
+   "excluded": 102,
+   "kept": 1728,
+   "reproduces_matrix": true
+  },
+  "OR": {
+   "correct": 685,
+   "incorrect": 1138,
+   "excluded": 7,
+   "kept": 1823,
+   "reproduces_matrix": false
+  },
+  "sabdab_rows": 776,
+  "heldout_rows": 116
+ },
+ "total_excluded": 146,
+ "rule_as_implemented": "correct = DockQ > 0.49 and iRMSD < 2.0 A; incorrect = DockQ <= 0.40 and iRMSD >= 2.0 A; everything else excluded"
+}

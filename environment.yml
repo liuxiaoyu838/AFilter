@@ -1,0 +1,30 @@
+# Environment used to verify this deposit (macOS arm64; the pins matter more than the platform).
+#   conda env create -f environment.yml && conda activate afilter
+#
+# scikit-learn is pinned to 1.0.2: the archived model objects were pickled with it and raise a
+# tree-node dtype error under 1.9+. That pin forces numpy<2 and Python 3.9.
+name: afilter
+channels: [conda-forge]
+dependencies:
+  - python=3.9
+  - numpy<2
+  - scikit-learn=1.0.2
+  - pandas
+  - scipy
+  - matplotlib
+  - pillow
+  - joblib
+  - biopython
+  - pip
+  - pip:
+      - pdb2sql
+      - pymupdf
+# Not installable from here, needed only to re-run the structural stages:
+#   PyRosetta  - S1, S2, S5. Academic licence from the Gray Lab, Johns Hopkins University.
+#                Verified with pyrosetta-2026.48+release.d8de4b42f1 (cp39, macosx_12_0_arm64).
+#   PyMOL      - S1. conda-forge `pymol-open-source` works; install it in its own environment,
+#                it does not co-install cleanly with the scikit-learn 1.0.2 pin.
+#   DockQ      - S4, if you want to recompute the raw per-chain-pair scores.
+#
+# Needed by one script only, which is not on the path to any manuscript number:
+#   pdbfixer, openmm - pipeline/s0_curation/final_check/miss_res_in_interface.py

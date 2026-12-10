@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: "AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized Interface Energy Filtering of AlphaFold3-Predicted Complex"
+message: "If you use this code or data, please cite the paper and this deposit."
+type: software
+authors:
+  - family-names: Liu
+    given-names: Xiaoyu
+    affiliation: "Key Laboratory of Quantitative Synthetic Biology, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China"
+    email: lxy@njmu.edu.cn
+  - family-names: Gong
+    given-names: Peng
+    affiliation: "Key Laboratory of Quantitative Synthetic Biology, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China"
+  - family-names: Liu
+    given-names: Chenli
+    affiliation: "Key Laboratory of Quantitative Synthetic Biology, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen, Guangdong, China"
+    email: cl.liu@siat.ac.cn
+  - family-names: Church
+    given-names: "George M."
+    affiliation: "Department of Genetics, Harvard Medical School, Boston, Massachusetts, USA"
+    email: gchurch@genetics.med.harvard.edu
+  - family-names: Wang
+    given-names: "Yu YoSean"
+    affiliation: "Institute of Digital Medicine, City University of Hong Kong, Hong Kong"
+    email: yosean.wang@cityu.edu.hk
+version: 1.0.0
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+keywords:
+  - AlphaFold3
+  - antibody
+  - nanobody
+  - epitope prediction
+  - interface energy
+  - Rosetta
+  - random forest
+  - quality filtering
+preferred-citation:
+  type: article
+  title: "AFilter: Improved Antibody Epitope Prediction by Machine Learning-Optimized Interface Energy Filtering of AlphaFold3-Predicted Complex"
+  authors:
+    - family-names: Liu
+      given-names: Xiaoyu
+    - family-names: Gong
+      given-names: Peng
+    - family-names: Liu
+      given-names: Chenli
+    - family-names: Church
+      given-names: "George M."
+    - family-names: Wang
+      given-names: "Yu YoSean"
+  year: 2026

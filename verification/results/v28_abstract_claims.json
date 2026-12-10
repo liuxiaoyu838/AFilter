@@ -1,0 +1,37 @@
+{
+ "nanobody-antigen": {
+  "validation": {
+   "split": "archived validation",
+   "eliminated_pct": 98.56,
+   "retained_pct": 97.12
+  },
+  "external": {
+   "split": "independent test (Jun-Nov 2025)",
+   "eliminated_pct": 95.0,
+   "retained_pct": 80.0
+  }
+ },
+ "antibody-antigen": {
+  "validation": {
+   "split": "archived validation",
+   "eliminated_pct": 92.52,
+   "retained_pct": 92.52
+  },
+  "external": {
+   "split": "independent test (Jun-Nov 2025)",
+   "eliminated_pct": 94.67,
+   "retained_pct": 81.9
+  }
+ },
+ "claim_over_90_eliminated": true,
+ "claim_over_90_retained": {
+  "nanobody-antigen": {
+   "validation": true,
+   "external": false
+  },
+  "antibody-antigen": {
+   "validation": true,
+   "external": false
+  }
+ }
+}

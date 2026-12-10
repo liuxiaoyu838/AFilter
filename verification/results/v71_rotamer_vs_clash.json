@@ -1,0 +1,58 @@
+{
+ "vhh": {
+  "correct|chi1_right": {
+   "residues": 1723,
+   "pct_in_overlap_over_0p8": 1.22,
+   "pct_in_overlap_over_0p4": 10.04
+  },
+  "correct|chi1_wrong": {
+   "residues": 357,
+   "pct_in_overlap_over_0p8": 4.2,
+   "pct_in_overlap_over_0p4": 10.64
+  },
+  "wrong|chi1_right": {
+   "residues": 5672,
+   "pct_in_overlap_over_0p8": 3.54,
+   "pct_in_overlap_over_0p4": 8.8
+  },
+  "wrong|chi1_wrong": {
+   "residues": 1524,
+   "pct_in_overlap_over_0p8": 3.94,
+   "pct_in_overlap_over_0p4": 10.24
+  },
+  "ratios": {
+   "wrong_over_correct_given_chi1_wrong": 0.94,
+   "wrong_over_correct_given_chi1_right": 2.9,
+   "chi1wrong_over_chi1right_in_correct": 3.44,
+   "chi1wrong_over_chi1right_in_wrong": 1.11
+  }
+ },
+ "vhvl": {
+  "correct|chi1_right": {
+   "residues": 5634,
+   "pct_in_overlap_over_0p8": 1.01,
+   "pct_in_overlap_over_0p4": 13.19
+  },
+  "correct|chi1_wrong": {
+   "residues": 1131,
+   "pct_in_overlap_over_0p8": 1.06,
+   "pct_in_overlap_over_0p4": 10.88
+  },
+  "wrong|chi1_right": {
+   "residues": 3319,
+   "pct_in_overlap_over_0p8": 3.04,
+   "pct_in_overlap_over_0p4": 9.61
+  },
+  "wrong|chi1_wrong": {
+   "residues": 971,
+   "pct_in_overlap_over_0p8": 2.68,
+   "pct_in_overlap_over_0p4": 11.23
+  },
+  "ratios": {
+   "wrong_over_correct_given_chi1_wrong": 2.53,
+   "wrong_over_correct_given_chi1_right": 3.01,
+   "chi1wrong_over_chi1right_in_correct": 1.05,
+   "chi1wrong_over_chi1right_in_wrong": 0.88
+  }
+ }
+}

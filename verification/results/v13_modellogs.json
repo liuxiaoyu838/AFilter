@@ -1,0 +1,22 @@
+{
+ "vhh": {
+  "evaluations": 102500,
+  "best_accuracy": 98.2,
+  "best_tpr": 98.56,
+  "best_fpr": 2.16,
+  "best_model": "/home/lxy/AF3-opti-477/18_training/RandomForest/vhh/24/models/random_forest_model_iteration_50178389_fold_4.pkl",
+  "median_accuracy": 94.24,
+  "mean_accuracy": 94.25,
+  "p95_accuracy": 95.68
+ },
+ "vhvl": {
+  "evaluations": 80000,
+  "best_accuracy": 92.76,
+  "best_tpr": 94.86,
+  "best_fpr": 9.35,
+  "best_model": "/home/lxy/AF3-opti-477/18_training/RandomForest/vhvl/25/models/random_forest_model_iteration_30033469_fold_3.pkl",
+  "median_accuracy": 90.42,
+  "mean_accuracy": 90.45,
+  "p95_accuracy": 91.36
+ }
+}

@@ -1,0 +1,39 @@
+Prior-art check for the repulsion-as-discriminator claim.
+Tool: WebSearch (extended mode) + in-browser full-text keyword extraction.
+Date: 2026-12-07.
+
+Queries issued
+--------------
+1. Rosetta interface energy rescoring AlphaFold predicted protein complexes discriminate correct
+   incorrect models clash repulsive
+2. physics-based energy score detects incorrect binding interface in deep learning predicted
+   complexes better than model confidence 2025
+3. van der Waals repulsive term alone discriminates near-native docking decoys antibody antigen
+   Rosetta REF2015 AUC single feature
+4. repulsive energy term alone model quality assessment AlphaFold-Multimer interface accuracy
+   single descriptor AUC
+5. steric clash score filter AlphaFold multimer models Rosetta energy term decomposition random
+   forest classify interface accuracy
+6. AlphaFold3 Boltz-1 Chai-1 rescoring filter false positive complexes physics energy 2026
+   benchmark predictor-agnostic
+7. AFilter interface energy filter AlphaFold3 antibody nanobody random forest Rosetta biorxiv
+   preprint
+   (issued to check whether a near-identical result retrieved by query 5 was prior art; it was
+   this project's own preprint, 10.64898/2026.08.16.745116)
+8. antibody antigen AlphaFold3 wrong epitope steric clash physics-based rescoring outperforms
+   ipTM confidence   [refused by the search backend; re-phrased as query 2]
+
+Full texts read and keyword-scanned
+-----------------------------------
+PMC12113263   AlphaRED, eLife 2025
+PMC10751731   Yin & Pierce, Protein Science 2023
+PMC12360200   What does AlphaFold3 learn about antibody and nanobody docking, bioRxiv 2024.09.21.614257
+              (bioRxiv itself returned HTTP 403 to automated access; the PMC mirror was used)
+
+Strings searched in each: repulsi, clash, fa_rep, van der Waals, strain, Rosetta, pLDDT, AUC,
+interface energy, REF2015.
+
+Limits of this check
+--------------------
+Nine queries and three full texts. It establishes "not surfaced", not "does not exist"; a
+term-decomposition result of this kind could sit in a supplementary table that no query reaches.

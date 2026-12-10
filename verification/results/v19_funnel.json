@@ -1,0 +1,35 @@
+{
+ "files_indexed": 1332,
+ "boxes": {
+  "9780": {
+   "files_with_exactly_this_many_lines": [],
+   "files_within_one_line": []
+  },
+  "3246": {
+   "files_with_exactly_this_many_lines": [
+    "zip1/original final code/second-to-last version/SAbDab_max95_non_redundant.csv",
+    "zip1/original final code/second-to-last version/new_pdb_data/2nd_need_check_Ab_id/SAbDab_max95_non_redundant.csv"
+   ],
+   "files_within_one_line": []
+  },
+  "1459": {
+   "files_with_exactly_this_many_lines": [
+    "zip1/original final code/second-to-last version/new_pdb_data/2nd_need_check_Ab_id/rcsb_true_2.csv",
+    "zip1/original final code/second-to-last version/new_pdb_data/3rd/rcsb_true_2.csv"
+   ],
+   "files_within_one_line": []
+  },
+  "1257": {
+   "files_with_exactly_this_many_lines": [],
+   "files_within_one_line": []
+  },
+  "1271": {
+   "files_with_exactly_this_many_lines": [],
+   "files_within_one_line": []
+  },
+  "1231": {
+   "files_with_exactly_this_many_lines": [],
+   "files_within_one_line": []
+  }
+ }
+}

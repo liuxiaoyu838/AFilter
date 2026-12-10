@@ -1,0 +1,48 @@
+{
+ "vhh": {
+  "rows": 1465,
+  "sources": {
+   "AlphaFold3": 1126,
+   "rcsb": 69,
+   "SAbDab": 270
+  },
+  "positives": 769,
+  "negatives": 696,
+  "labelled_af3": 1126,
+  "label_rule": {
+   "checked": 1126,
+   "agree": 1126,
+   "disagree": [],
+   "ambiguous": 0
+  },
+  "missing_metric_markers": {
+   "-": 339
+  },
+  "pct_success": 38.19,
+  "pct_dockq_le_040": 61.81,
+  "cols": 43
+ },
+ "vhvl": {
+  "rows": 2620,
+  "sources": {
+   "AlphaFold3": 1728,
+   "rcsb": 116,
+   "SAbDab": 776
+  },
+  "positives": 1577,
+  "negatives": 1043,
+  "labelled_af3": 1728,
+  "label_rule": {
+   "checked": 1728,
+   "agree": 1728,
+   "disagree": [],
+   "ambiguous": 0
+  },
+  "missing_metric_markers": {
+   "-": 892
+  },
+  "pct_success": 39.64,
+  "pct_dockq_le_040": 60.36,
+  "cols": 43
+ }
+}

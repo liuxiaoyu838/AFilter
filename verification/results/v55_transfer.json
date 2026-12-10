@@ -1,0 +1,22 @@
+{
+ "vhh": {
+  "trained_on": "AF3 predictions only; no experimental structure ever seen",
+  "accept_rate_unseen_experimental": 92.9,
+  "accept_rate_af3_correct": 93.4,
+  "accept_rate_af3_incorrect": 22.7,
+  "iptm_accept_rate_experimental_at_0p8": 59.7,
+  "n_experimental": 339,
+  "provenance_auc_median": 0.964,
+  "splits": 40
+ },
+ "vhvl": {
+  "trained_on": "AF3 predictions only; no experimental structure ever seen",
+  "accept_rate_unseen_experimental": 95.3,
+  "accept_rate_af3_correct": 88.5,
+  "accept_rate_af3_incorrect": 21.7,
+  "iptm_accept_rate_experimental_at_0p8": 60.7,
+  "n_experimental": 892,
+  "provenance_auc_median": 0.9817,
+  "splits": 40
+ }
+}

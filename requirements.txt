@@ -1,0 +1,14 @@
+# pip equivalent of environment.yml; use Python 3.9.
+numpy<2
+scikit-learn==1.0.2
+pandas
+scipy
+matplotlib
+pillow
+joblib
+biopython
+pdb2sql
+pymupdf
+# PyRosetta, PyMOL and DockQ are not on PyPI under these terms - see INSTALL.md.
+# One script needs extras that nothing else uses, so they are left out of the pin set:
+#   pdbfixer, openmm  - pipeline/s0_curation/final_check/miss_res_in_interface.py

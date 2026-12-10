@@ -1,0 +1,62 @@
+{
+ "AF3|vhh": {
+  "n": 817,
+  "positives": 178,
+  "fa_rep_auc": 0.906,
+  "fa_rep_ci95": [
+   0.846,
+   0.948
+  ],
+  "retrained_on_own_auc": 0.906
+ },
+ "Boltz-1|vhh": {
+  "n": 292,
+  "positives": 18,
+  "fa_rep_auc": 0.844,
+  "fa_rep_ci95": [
+   0.669,
+   0.963
+  ],
+  "retrained_on_own_auc": 0.749
+ },
+ "Chai-1|vhh": {
+  "n": 292,
+  "positives": 19,
+  "fa_rep_auc": 0.901,
+  "fa_rep_ci95": [
+   0.766,
+   0.988
+  ],
+  "retrained_on_own_auc": 0.774
+ },
+ "AF3|vhvl": {
+  "n": 675,
+  "positives": 175,
+  "fa_rep_auc": 0.926,
+  "fa_rep_ci95": [
+   0.881,
+   0.962
+  ],
+  "retrained_on_own_auc": 0.878
+ },
+ "Boltz-1|vhvl": {
+  "n": 231,
+  "positives": 10,
+  "fa_rep_auc": 0.986,
+  "fa_rep_ci95": [
+   0.971,
+   0.997
+  ],
+  "retrained_on_own_auc": 0.736
+ },
+ "Chai-1|vhvl": {
+  "n": 217,
+  "positives": 6,
+  "fa_rep_auc": 0.69,
+  "fa_rep_ci95": [
+   0.358,
+   1.0
+  ],
+  "retrained_on_own_auc": 0.561
+ }
+}

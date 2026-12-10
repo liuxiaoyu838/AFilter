@@ -1,0 +1,602 @@
+{
+ "vhh": {
+  "runs": 500,
+  "features": 36,
+  "ranking": [
+   {
+    "rank": 1,
+    "feature": "Ab_fa_rep",
+    "mean": 0.3173,
+    "median": 0.3166,
+    "p25": 0.302,
+    "p75": 0.3328
+   },
+   {
+    "rank": 2,
+    "feature": "Ag_fa_rep",
+    "mean": 0.2209,
+    "median": 0.2203,
+    "p25": 0.2065,
+    "p75": 0.2357
+   },
+   {
+    "rank": 3,
+    "feature": "Ab_hbond_bb_sc",
+    "mean": 0.0485,
+    "median": 0.0486,
+    "p25": 0.0443,
+    "p75": 0.0527
+   },
+   {
+    "rank": 4,
+    "feature": "Ag_hbond_bb_sc",
+    "mean": 0.046,
+    "median": 0.046,
+    "p25": 0.0422,
+    "p75": 0.0496
+   },
+   {
+    "rank": 5,
+    "feature": "Ab_fa_intra_rep",
+    "mean": 0.0357,
+    "median": 0.0356,
+    "p25": 0.0327,
+    "p75": 0.0387
+   },
+   {
+    "rank": 6,
+    "feature": "Ab_hbond_sc",
+    "mean": 0.0309,
+    "median": 0.0306,
+    "p25": 0.0278,
+    "p75": 0.0339
+   },
+   {
+    "rank": 7,
+    "feature": "Ag_fa_dun",
+    "mean": 0.0297,
+    "median": 0.0295,
+    "p25": 0.0268,
+    "p75": 0.0322
+   },
+   {
+    "rank": 8,
+    "feature": "Ab_omega",
+    "mean": 0.029,
+    "median": 0.0287,
+    "p25": 0.0261,
+    "p75": 0.0316
+   },
+   {
+    "rank": 9,
+    "feature": "Ab_fa_elec",
+    "mean": 0.0237,
+    "median": 0.0236,
+    "p25": 0.021,
+    "p75": 0.0262
+   },
+   {
+    "rank": 10,
+    "feature": "Ag_fa_intra_rep",
+    "mean": 0.0202,
+    "median": 0.0202,
+    "p25": 0.0182,
+    "p75": 0.0221
+   },
+   {
+    "rank": 11,
+    "feature": "Ab_p_aa_pp",
+    "mean": 0.017,
+    "median": 0.0168,
+    "p25": 0.0147,
+    "p75": 0.0188
+   },
+   {
+    "rank": 12,
+    "feature": "Ab_fa_dun",
+    "mean": 0.0152,
+    "median": 0.0151,
+    "p25": 0.0137,
+    "p75": 0.0165
+   },
+   {
+    "rank": 13,
+    "feature": "Ag_p_aa_pp",
+    "mean": 0.0151,
+    "median": 0.015,
+    "p25": 0.0136,
+    "p75": 0.0165
+   },
+   {
+    "rank": 14,
+    "feature": "Ag_fa_atr",
+    "mean": 0.0135,
+    "median": 0.0135,
+    "p25": 0.0119,
+    "p75": 0.0148
+   },
+   {
+    "rank": 15,
+    "feature": "Ag_fa_intra_sol",
+    "mean": 0.0131,
+    "median": 0.0131,
+    "p25": 0.0114,
+    "p75": 0.0148
+   },
+   {
+    "rank": 16,
+    "feature": "Ag_omega",
+    "mean": 0.0124,
+    "median": 0.0124,
+    "p25": 0.0108,
+    "p75": 0.014
+   },
+   {
+    "rank": 17,
+    "feature": "Ab_lk_ball_wtd",
+    "mean": 0.0117,
+    "median": 0.0115,
+    "p25": 0.0101,
+    "p75": 0.0131
+   },
+   {
+    "rank": 18,
+    "feature": "Ab_fa_sol",
+    "mean": 0.0113,
+    "median": 0.0113,
+    "p25": 0.01,
+    "p75": 0.0126
+   },
+   {
+    "rank": 19,
+    "feature": "Ag_lk_ball_wtd",
+    "mean": 0.0113,
+    "median": 0.0113,
+    "p25": 0.0099,
+    "p75": 0.0127
+   },
+   {
+    "rank": 20,
+    "feature": "Ag_hbond_sc",
+    "mean": 0.0103,
+    "median": 0.0102,
+    "p25": 0.009,
+    "p75": 0.0116
+   },
+   {
+    "rank": 21,
+    "feature": "Ab_fa_atr",
+    "mean": 0.0099,
+    "median": 0.0097,
+    "p25": 0.0086,
+    "p75": 0.011
+   },
+   {
+    "rank": 22,
+    "feature": "Ag_fa_sol",
+    "mean": 0.0096,
+    "median": 0.0096,
+    "p25": 0.0084,
+    "p75": 0.0107
+   },
+   {
+    "rank": 23,
+    "feature": "Ag_fa_elec",
+    "mean": 0.0068,
+    "median": 0.0068,
+    "p25": 0.006,
+    "p75": 0.0076
+   },
+   {
+    "rank": 24,
+    "feature": "Ab_pro_close",
+    "mean": 0.0067,
+    "median": 0.0066,
+    "p25": 0.0059,
+    "p75": 0.0075
+   },
+   {
+    "rank": 25,
+    "feature": "Ab_fa_intra_sol",
+    "mean": 0.0066,
+    "median": 0.0065,
+    "p25": 0.0055,
+    "p75": 0.0074
+   },
+   {
+    "rank": 26,
+    "feature": "Ag_rama_prepro",
+    "mean": 0.0063,
+    "median": 0.0063,
+    "p25": 0.0055,
+    "p75": 0.0071
+   },
+   {
+    "rank": 27,
+    "feature": "Ab_dslf_fa13",
+    "mean": 0.0054,
+    "median": 0.0054,
+    "p25": 0.0046,
+    "p75": 0.0061
+   },
+   {
+    "rank": 28,
+    "feature": "Ag_dslf_fa13",
+    "mean": 0.0051,
+    "median": 0.005,
+    "p25": 0.0043,
+    "p75": 0.0059
+   },
+   {
+    "rank": 29,
+    "feature": "Ab_rama_prepro",
+    "mean": 0.0048,
+    "median": 0.0048,
+    "p25": 0.0042,
+    "p75": 0.0054
+   },
+   {
+    "rank": 30,
+    "feature": "Ag_pro_close",
+    "mean": 0.0047,
+    "median": 0.0046,
+    "p25": 0.0039,
+    "p75": 0.0054
+   },
+   {
+    "rank": 31,
+    "feature": "Ag_yhh_planarity",
+    "mean": 0.001,
+    "median": 0.001,
+    "p25": 0.0008,
+    "p75": 0.0012
+   },
+   {
+    "rank": 32,
+    "feature": "Ab_yhh_planarity",
+    "mean": 0.0004,
+    "median": 0.0003,
+    "p25": 0.0003,
+    "p75": 0.0005
+   },
+   {
+    "rank": 33,
+    "feature": "Ab_hbond_sr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 34,
+    "feature": "Ab_hbond_lr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 35,
+    "feature": "Ag_hbond_sr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 36,
+    "feature": "Ag_hbond_lr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   }
+  ],
+  "named_in_text": {
+   "Ab_rama_prepro": 29,
+   "Ag_rama_prepro": 26,
+   "Ab_fa_elec": 9,
+   "Ag_fa_elec": 23
+  }
+ },
+ "vhvl": {
+  "runs": 500,
+  "features": 36,
+  "ranking": [
+   {
+    "rank": 1,
+    "feature": "Ab_fa_rep",
+    "mean": 0.3617,
+    "median": 0.3621,
+    "p25": 0.3436,
+    "p75": 0.3795
+   },
+   {
+    "rank": 2,
+    "feature": "Ag_fa_rep",
+    "mean": 0.2586,
+    "median": 0.2575,
+    "p25": 0.2424,
+    "p75": 0.2738
+   },
+   {
+    "rank": 3,
+    "feature": "Ag_omega",
+    "mean": 0.049,
+    "median": 0.0485,
+    "p25": 0.0447,
+    "p75": 0.0535
+   },
+   {
+    "rank": 4,
+    "feature": "Ab_hbond_sc",
+    "mean": 0.0405,
+    "median": 0.0403,
+    "p25": 0.0366,
+    "p75": 0.0445
+   },
+   {
+    "rank": 5,
+    "feature": "Ab_fa_intra_rep",
+    "mean": 0.0302,
+    "median": 0.03,
+    "p25": 0.0279,
+    "p75": 0.0324
+   },
+   {
+    "rank": 6,
+    "feature": "Ab_hbond_bb_sc",
+    "mean": 0.0274,
+    "median": 0.0272,
+    "p25": 0.0241,
+    "p75": 0.0302
+   },
+   {
+    "rank": 7,
+    "feature": "Ag_dslf_fa13",
+    "mean": 0.0247,
+    "median": 0.0248,
+    "p25": 0.0217,
+    "p75": 0.0274
+   },
+   {
+    "rank": 8,
+    "feature": "Ab_omega",
+    "mean": 0.0235,
+    "median": 0.0234,
+    "p25": 0.0208,
+    "p75": 0.026
+   },
+   {
+    "rank": 9,
+    "feature": "Ab_fa_dun",
+    "mean": 0.023,
+    "median": 0.0229,
+    "p25": 0.0213,
+    "p75": 0.0246
+   },
+   {
+    "rank": 10,
+    "feature": "Ag_hbond_bb_sc",
+    "mean": 0.0175,
+    "median": 0.0175,
+    "p25": 0.0157,
+    "p75": 0.0193
+   },
+   {
+    "rank": 11,
+    "feature": "Ag_hbond_sc",
+    "mean": 0.0172,
+    "median": 0.0171,
+    "p25": 0.0154,
+    "p75": 0.0189
+   },
+   {
+    "rank": 12,
+    "feature": "Ab_fa_elec",
+    "mean": 0.0147,
+    "median": 0.0146,
+    "p25": 0.0131,
+    "p75": 0.0163
+   },
+   {
+    "rank": 13,
+    "feature": "Ag_fa_intra_rep",
+    "mean": 0.0139,
+    "median": 0.0138,
+    "p25": 0.0125,
+    "p75": 0.0151
+   },
+   {
+    "rank": 14,
+    "feature": "Ag_fa_dun",
+    "mean": 0.0115,
+    "median": 0.0114,
+    "p25": 0.0103,
+    "p75": 0.0126
+   },
+   {
+    "rank": 15,
+    "feature": "Ag_fa_sol",
+    "mean": 0.0111,
+    "median": 0.0111,
+    "p25": 0.0097,
+    "p75": 0.0123
+   },
+   {
+    "rank": 16,
+    "feature": "Ag_fa_atr",
+    "mean": 0.0091,
+    "median": 0.0091,
+    "p25": 0.008,
+    "p75": 0.0103
+   },
+   {
+    "rank": 17,
+    "feature": "Ab_fa_atr",
+    "mean": 0.0074,
+    "median": 0.0073,
+    "p25": 0.0065,
+    "p75": 0.0082
+   },
+   {
+    "rank": 18,
+    "feature": "Ab_rama_prepro",
+    "mean": 0.0073,
+    "median": 0.0073,
+    "p25": 0.0066,
+    "p75": 0.0081
+   },
+   {
+    "rank": 19,
+    "feature": "Ag_fa_intra_sol",
+    "mean": 0.0062,
+    "median": 0.0062,
+    "p25": 0.0055,
+    "p75": 0.0069
+   },
+   {
+    "rank": 20,
+    "feature": "Ab_fa_sol",
+    "mean": 0.0061,
+    "median": 0.006,
+    "p25": 0.0054,
+    "p75": 0.0067
+   },
+   {
+    "rank": 21,
+    "feature": "Ag_rama_prepro",
+    "mean": 0.0058,
+    "median": 0.0058,
+    "p25": 0.0051,
+    "p75": 0.0065
+   },
+   {
+    "rank": 22,
+    "feature": "Ag_fa_elec",
+    "mean": 0.0055,
+    "median": 0.0054,
+    "p25": 0.0048,
+    "p75": 0.0062
+   },
+   {
+    "rank": 23,
+    "feature": "Ag_p_aa_pp",
+    "mean": 0.0054,
+    "median": 0.0054,
+    "p25": 0.0047,
+    "p75": 0.006
+   },
+   {
+    "rank": 24,
+    "feature": "Ab_pro_close",
+    "mean": 0.0047,
+    "median": 0.0046,
+    "p25": 0.0041,
+    "p75": 0.0053
+   },
+   {
+    "rank": 25,
+    "feature": "Ab_fa_intra_sol",
+    "mean": 0.0041,
+    "median": 0.0041,
+    "p25": 0.0036,
+    "p75": 0.0047
+   },
+   {
+    "rank": 26,
+    "feature": "Ag_lk_ball_wtd",
+    "mean": 0.0035,
+    "median": 0.0035,
+    "p25": 0.003,
+    "p75": 0.004
+   },
+   {
+    "rank": 27,
+    "feature": "Ab_p_aa_pp",
+    "mean": 0.0033,
+    "median": 0.0032,
+    "p25": 0.0028,
+    "p75": 0.0037
+   },
+   {
+    "rank": 28,
+    "feature": "Ag_pro_close",
+    "mean": 0.003,
+    "median": 0.0029,
+    "p25": 0.0025,
+    "p75": 0.0034
+   },
+   {
+    "rank": 29,
+    "feature": "Ab_lk_ball_wtd",
+    "mean": 0.0027,
+    "median": 0.0027,
+    "p25": 0.0023,
+    "p75": 0.0031
+   },
+   {
+    "rank": 30,
+    "feature": "Ab_dslf_fa13",
+    "mean": 0.0009,
+    "median": 0.0009,
+    "p25": 0.0006,
+    "p75": 0.0011
+   },
+   {
+    "rank": 31,
+    "feature": "Ab_yhh_planarity",
+    "mean": 0.0004,
+    "median": 0.0004,
+    "p25": 0.0003,
+    "p75": 0.0005
+   },
+   {
+    "rank": 32,
+    "feature": "Ag_yhh_planarity",
+    "mean": 0.0002,
+    "median": 0.0002,
+    "p25": 0.0001,
+    "p75": 0.0003
+   },
+   {
+    "rank": 33,
+    "feature": "Ab_hbond_sr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 34,
+    "feature": "Ab_hbond_lr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 35,
+    "feature": "Ag_hbond_sr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   },
+   {
+    "rank": 36,
+    "feature": "Ag_hbond_lr_bb",
+    "mean": 0.0,
+    "median": 0.0,
+    "p25": 0.0,
+    "p75": 0.0
+   }
+  ],
+  "named_in_text": {
+   "Ab_rama_prepro": 18,
+   "Ag_rama_prepro": 21,
+   "Ab_fa_elec": 12,
+   "Ag_fa_elec": 22
+  }
+ }
+}

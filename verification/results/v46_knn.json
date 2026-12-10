@@ -1,0 +1,158 @@
+{
+ "vhh": {
+  "n_rows": 1465,
+  "n_pdb_entries": 348,
+  "rows_per_entry_median": 1.0,
+  "nearest_train_neighbour_is_same_pdb": 0.6553,
+  "auc": {
+   "conformation_split": {
+    "KNN": {
+     "mean": 0.9723,
+     "sd": 0.0068
+    },
+    "RandomForest": {
+     "mean": 0.9845,
+     "sd": 0.0059
+    },
+    "GBDT": {
+     "mean": 0.9867,
+     "sd": 0.0048
+    },
+    "AdaBoost": {
+     "mean": 0.9814,
+     "sd": 0.0056
+    },
+    "Decision Tree": {
+     "mean": 0.9196,
+     "sd": 0.0116
+    },
+    "Naive Bayes": {
+     "mean": 0.8889,
+     "sd": 0.0209
+    },
+    "_rank": [
+     "GBDT",
+     "RandomForest",
+     "AdaBoost",
+     "KNN",
+     "Decision Tree",
+     "Naive Bayes"
+    ],
+    "_knn_rank": 4
+   },
+   "pdb_grouped_split": {
+    "KNN": {
+     "mean": 0.8523,
+     "sd": 0.0398
+    },
+    "RandomForest": {
+     "mean": 0.9695,
+     "sd": 0.0196
+    },
+    "GBDT": {
+     "mean": 0.9583,
+     "sd": 0.0177
+    },
+    "AdaBoost": {
+     "mean": 0.9506,
+     "sd": 0.0209
+    },
+    "Decision Tree": {
+     "mean": 0.8259,
+     "sd": 0.0215
+    },
+    "Naive Bayes": {
+     "mean": 0.8295,
+     "sd": 0.0669
+    },
+    "_rank": [
+     "RandomForest",
+     "GBDT",
+     "AdaBoost",
+     "KNN",
+     "Naive Bayes",
+     "Decision Tree"
+    ],
+    "_knn_rank": 4
+   }
+  }
+ },
+ "vhvl": {
+  "n_rows": 2620,
+  "n_pdb_entries": 897,
+  "rows_per_entry_median": 1.0,
+  "nearest_train_neighbour_is_same_pdb": 0.5401,
+  "auc": {
+   "conformation_split": {
+    "KNN": {
+     "mean": 0.9677,
+     "sd": 0.0043
+    },
+    "RandomForest": {
+     "mean": 0.9691,
+     "sd": 0.0068
+    },
+    "GBDT": {
+     "mean": 0.9802,
+     "sd": 0.0046
+    },
+    "AdaBoost": {
+     "mean": 0.9654,
+     "sd": 0.0066
+    },
+    "Decision Tree": {
+     "mean": 0.8929,
+     "sd": 0.0146
+    },
+    "Naive Bayes": {
+     "mean": 0.9008,
+     "sd": 0.0153
+    },
+    "_rank": [
+     "GBDT",
+     "RandomForest",
+     "KNN",
+     "AdaBoost",
+     "Naive Bayes",
+     "Decision Tree"
+    ],
+    "_knn_rank": 3
+   },
+   "pdb_grouped_split": {
+    "KNN": {
+     "mean": 0.816,
+     "sd": 0.0428
+    },
+    "RandomForest": {
+     "mean": 0.9496,
+     "sd": 0.0186
+    },
+    "GBDT": {
+     "mean": 0.9467,
+     "sd": 0.0228
+    },
+    "AdaBoost": {
+     "mean": 0.9216,
+     "sd": 0.0213
+    },
+    "Decision Tree": {
+     "mean": 0.8389,
+     "sd": 0.0306
+    },
+    "Naive Bayes": {
+     "mean": 0.8817,
+     "sd": 0.0478
+    },
+    "_rank": [
+     "RandomForest",
+     "GBDT",
+     "AdaBoost",
+     "Naive Bayes",
+     "Decision Tree",
+     "KNN"
+    ],
+    "_knn_rank": 6
+   }
+  }
+ }
+}

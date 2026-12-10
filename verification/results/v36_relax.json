@@ -1,0 +1,38 @@
+{
+ "vhh": {
+  "no_relax": {
+   "n": 274,
+   "accuracy": 97.81,
+   "TPR": 97.04,
+   "FPR": 1.44,
+   "AUC": 0.9923
+  },
+  "relax": {
+   "n": 274,
+   "accuracy": 87.96,
+   "TPR": 91.85,
+   "FPR": 15.83,
+   "AUC": 0.9284
+  },
+  "delta_accuracy": -9.85,
+  "delta_AUC": -0.0639
+ },
+ "vhvl": {
+  "no_relax": {
+   "n": 387,
+   "accuracy": 91.73,
+   "TPR": 90.75,
+   "FPR": 7.48,
+   "AUC": 0.9693
+  },
+  "relax": {
+   "n": 387,
+   "accuracy": 80.36,
+   "TPR": 86.71,
+   "FPR": 24.77,
+   "AUC": 0.8752
+  },
+  "delta_accuracy": -11.37,
+  "delta_AUC": -0.0941
+ }
+}

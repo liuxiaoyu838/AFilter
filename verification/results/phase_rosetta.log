@@ -1,0 +1,85 @@
+installing $AFILTER_VERIFY_ROOT/_env/pyrosetta-2026.48+release.d8de4b42f1-cp39-cp39-macosx_12_0_arm64.whl
+pyrosetta ┌───────────────────────────────────────────────────────────────────────────────┐
+│                                  PyRosetta-4                                  │
+│               Created in JHU by Sergey Lyskov and PyRosetta Team              │
+│               (C) Copyright Rosetta Commons Member Institutions               │
+│                                                                               │
+│ NOTE: USE OF PyRosetta FOR COMMERCIAL PURPOSES REQUIRES PURCHASE OF A LICENSE │
+│          See LICENSE.PyRosetta.md or email license@uw.edu for details         │
+└───────────────────────────────────────────────────────────────────────────────┘
+PyRosetta-4 2026 [Rosetta PyRosetta4.Release.python39.m1 2026.48+release.d8de4b42f152a082d852f1f1db84831c28e9135d 2026-11-20T10:25:08] retrieved from: http://www.pyrosetta.org
+=== S2 rebuild ===
+{"modality": "vhh", "shard": 1, "structures": 252, "identical": 252, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 711711, "hydrogens_rebuilt": 711711, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhh", "shard": 5, "structures": 251, "identical": 251, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 724016, "hydrogens_rebuilt": 724016, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhh", "shard": 3, "structures": 251, "identical": 251, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 700685, "hydrogens_rebuilt": 700685, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhh", "shard": 2, "structures": 252, "identical": 252, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 703559, "hydrogens_rebuilt": 703559, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhh", "shard": 4, "structures": 251, "identical": 251, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 717767, "hydrogens_rebuilt": 717767, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhh", "shard": 0, "structures": 252, "identical": 252, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 721871, "hydrogens_rebuilt": 721871, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 5, "structures": 453, "identical": 453, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1803309, "hydrogens_rebuilt": 1803309, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 3, "structures": 454, "identical": 454, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1818009, "hydrogens_rebuilt": 1818009, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 0, "structures": 454, "identical": 454, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1787450, "hydrogens_rebuilt": 1787450, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 2, "structures": 454, "identical": 454, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1807684, "hydrogens_rebuilt": 1807684, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 4, "structures": 453, "identical": 453, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1816441, "hydrogens_rebuilt": 1816441, "n_mismatches": 0, "n_errors": 0}
+{"modality": "vhvl", "shard": 1, "structures": 454, "identical": 454, "max_heavy_atom_deviation_A": 0.0, "hydrogens_in_original": 1836520, "hydrogens_rebuilt": 1836520, "n_mismatches": 0, "n_errors": 0}
+=== S5 energies ===
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+vhh shard 2: 189 structures in 77s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_2.json
+vhh shard 3: 189 structures in 77s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_3.json
+vhh shard 5: 188 structures in 78s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_5.json
+vhh shard 1: 189 structures in 78s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_1.json
+vhh shard 0: 189 structures in 78s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_0.json
+vhh shard 4: 189 structures in 78s (0.41s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_4.json
+vhh shard 6: 188 structures in 78s (0.42s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_6.json
+vhh shard 7: 188 structures in 79s (0.42s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhh_7.json
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+vhvl shard 2: 340 structures in 229s (0.67s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_2.json
+vhvl shard 5: 340 structures in 232s (0.68s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_5.json
+vhvl shard 0: 341 structures in 232s (0.68s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_0.json
+vhvl shard 4: 340 structures in 233s (0.69s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_4.json
+vhvl shard 3: 340 structures in 234s (0.69s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_3.json
+vhvl shard 6: 340 structures in 234s (0.69s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_6.json
+vhvl shard 7: 340 structures in 235s (0.69s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_7.json
+vhvl shard 1: 341 structures in 236s (0.69s each), 0 errors -> $AFILTER_VERIFY_ROOT/_verify/results/s5_vhvl_1.json
+=== Figure 2C ===
+7vnb_Abseq1-118---Agseq119-330_AlphaFold3_5894
+   W99: published 647.45  recomputed 647.45  rank 1 of 82  EXACT
+   S103: published 613.45  recomputed 613.45  rank 2 of 82  EXACT
+Traceback (most recent call last):
+  File "$AFILTER_VERIFY_ROOT/_verify/scripts/v38_fig2c.py", line 28, in <module>
+    ab,ag,_=assign(p)
+  File "$AFILTER_VERIFY_ROOT/_verify/scripts/chain_roles.py", line 37, in assign
+    ch = chain_ranges(pdb_path)
+  File "$AFILTER_VERIFY_ROOT/_verify/scripts/chain_roles.py", line 19, in chain_ranges
+    with open(pdb_path) as fh:
+FileNotFoundError: [Errno 2] No such file or directory: '$AFILTER_VERIFY_ROOT/_verify/work/struct/vhvl/8y9t_Abseq1-126---Agseq127-717_AlphaFold3_4567.pdb'
+=== overhead ===
+$AFILTER_VERIFY_ROOT/_env/py39/lib/python3.9/site-packages/pdb2sql/interface.py:147: UserWarning: No contact atoms detected in pdb2sql
+  warnings.warn('No contact atoms detected in pdb2sql')
+{
+ "structures_timed": 60,
+ "interface_detection_s": 0.23,
+ "rosetta_scoring_s": 0.223,
+ "total_per_conformation_s": 0.453,
+ "random_forest_call_s": 0.00098597,
+ "per_target_15_conformations_s": 6.8,
+ "pct_of_1h_af3": 0.189,
+ "pct_of_2h_af3": 0.094
+}
+wrote $AFILTER_VERIFY_ROOT/_verify/results/v39_overhead.json
+ROSETTA_PHASE_DONE

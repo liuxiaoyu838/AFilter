@@ -1,0 +1,26 @@
+{
+ "vhh": {
+  "structures_recomputed": 1509,
+  "values_compared": 54324,
+  "worst_abs_diff_avg": 1.3784529073745944e-12,
+  "worst_abs_diff_total": 3.992628450077973e-11,
+  "structures_not_in_archive": 0,
+  "failures": 0,
+  "failure_examples": [],
+  "disagreements": [],
+  "seconds_total": 624.0,
+  "seconds_per_structure": 0.414
+ },
+ "vhvl": {
+  "structures_recomputed": 2722,
+  "values_compared": 97992,
+  "worst_abs_diff_avg": 1.1506351427215122e-12,
+  "worst_abs_diff_total": 4.717559676237215e-11,
+  "structures_not_in_archive": 0,
+  "failures": 0,
+  "failure_examples": [],
+  "disagreements": [],
+  "seconds_total": 1864.8,
+  "seconds_per_structure": 0.685
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "vhh": {
+  "replicates": 1000,
+  "classifiers": {
+   "KNN": 0.9523,
+   "RandomForest": 0.9497,
+   "GBDT": 0.9444,
+   "Adaboost": 0.941,
+   "Decision Tree": 0.9128,
+   "Naive Bayes": 0.9028
+  },
+  "ranking": [
+   "KNN",
+   "RandomForest",
+   "GBDT",
+   "Adaboost",
+   "Decision Tree",
+   "Naive Bayes"
+  ],
+  "p_rf_vs_gbdt_full": 6.704841907856293e-08,
+  "p_median_at_n100": 0.0865,
+  "pct_of_n100_draws_significant": 39.6
+ },
+ "vhvl": {
+  "replicates": 1000,
+  "classifiers": {
+   "KNN": 0.9695,
+   "Adaboost": 0.9447,
+   "RandomForest": 0.9406,
+   "GBDT": 0.9374,
+   "Decision Tree": 0.9108,
+   "Naive Bayes": 0.854
+  },
+  "ranking": [
+   "KNN",
+   "Adaboost",
+   "RandomForest",
+   "GBDT",
+   "Decision Tree",
+   "Naive Bayes"
+  ],
+  "p_rf_vs_gbdt_full": 4.602832765639179e-08,
+  "p_median_at_n100": 0.0925,
+  "pct_of_n100_draws_significant": 38.8
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "vhh": {
+  "predictions": 1170,
+  "missing_or_unmatched": 0,
+  "chain_pairs_per_complex": {
+   "1": 1125,
+   "3": 30,
+   "2": 15
+  },
+  "rule_matches": {
+   "mean_A_pairs": 1125,
+   "mean_cross_pairs": 1125,
+   "sumA_over_allpairs": 1170
+  },
+  "worst_abs_diff": {
+   "mean_A_pairs": 0.0,
+   "mean_cross_pairs": 0.0,
+   "sumA_over_allpairs": 0.0
+  }
+ },
+ "vhvl": {
+  "predictions": 1830,
+  "missing_or_unmatched": 0,
+  "chain_pairs_per_complex": {
+   "3": 1725,
+   "2": 30,
+   "7": 15,
+   "5": 45,
+   "6": 15
+  },
+  "rule_matches": {
+   "mean_cross_pairs": 1830
+  },
+  "worst_abs_diff": {
+   "mean_cross_pairs": 1.4210854715202004e-14
+  }
+ }
+}

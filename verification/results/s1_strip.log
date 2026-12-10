@@ -1,0 +1,15 @@
+{"modality": "vhh", "shard": 2, "stripped": 252, "errors": [], "n_errors": 0}
+{"modality": "vhh", "shard": 1, "stripped": 252, "errors": [], "n_errors": 0}
+{"modality": "vhh", "shard": 3, "stripped": 251, "errors": [], "n_errors": 0}
+{"modality": "vhh", "shard": 4, "stripped": 251, "errors": [], "n_errors": 0}
+{"modality": "vhh", "shard": 0, "stripped": 252, "errors": [], "n_errors": 0}
+{"modality": "vhh", "shard": 5, "stripped": 251, "errors": [], "n_errors": 0}
+vhh stripped
+{"modality": "vhvl", "shard": 0, "stripped": 454, "errors": [], "n_errors": 0}
+{"modality": "vhvl", "shard": 2, "stripped": 454, "errors": [], "n_errors": 0}
+{"modality": "vhvl", "shard": 3, "stripped": 454, "errors": [], "n_errors": 0}
+{"modality": "vhvl", "shard": 4, "stripped": 453, "errors": [], "n_errors": 0}
+{"modality": "vhvl", "shard": 5, "stripped": 453, "errors": [], "n_errors": 0}
+{"modality": "vhvl", "shard": 1, "stripped": 454, "errors": [], "n_errors": 0}
+vhvl stripped
+S1_DONE

@@ -1,0 +1,10 @@
+{
+ "structures_timed": 60,
+ "interface_detection_s": 0.23,
+ "rosetta_scoring_s": 0.223,
+ "total_per_conformation_s": 0.453,
+ "random_forest_call_s": 0.00098597,
+ "per_target_15_conformations_s": 6.8,
+ "pct_of_1h_af3": 0.189,
+ "pct_of_2h_af3": 0.094
+}

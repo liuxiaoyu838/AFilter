@@ -1,0 +1,99 @@
+{
+ "7vnb_Abseq1-118---Agseq119-330_AlphaFold3_5894": {
+  "modality": "vhh",
+  "interface_residues": 82,
+  "top5": [
+   {
+    "fa_rep": 647.45,
+    "chain": "A",
+    "resi": 99,
+    "resn": "TRP"
+   },
+   {
+    "fa_rep": 613.45,
+    "chain": "A",
+    "resi": 103,
+    "resn": "SER"
+   },
+   {
+    "fa_rep": 82.83,
+    "chain": "A",
+    "resi": 43,
+    "resn": "LYS"
+   },
+   {
+    "fa_rep": 57.25,
+    "chain": "B",
+    "resi": 194,
+    "resn": "ARG"
+   },
+   {
+    "fa_rep": 35.24,
+    "chain": "B",
+    "resi": 296,
+    "resn": "TYR"
+   }
+  ],
+  "annotations": {
+   "W99": {
+    "published": 647.45,
+    "recomputed": 647.45,
+    "chain": "A",
+    "rank_in_interface": 1,
+    "exact": true
+   },
+   "S103": {
+    "published": 613.45,
+    "recomputed": 613.45,
+    "chain": "A",
+    "rank_in_interface": 2,
+    "exact": true
+   }
+  }
+ },
+ "8y9t_Abseq1-126---Agseq127-717_AlphaFold3_4567": {
+  "modality": "vhh",
+  "interface_residues": 52,
+  "top5": [
+   {
+    "fa_rep": 1069.87,
+    "chain": "A",
+    "resi": 33,
+    "resn": "TRP"
+   },
+   {
+    "fa_rep": 875.73,
+    "chain": "B",
+    "resi": 178,
+    "resn": "ALA"
+   },
+   {
+    "fa_rep": 178.58,
+    "chain": "B",
+    "resi": 131,
+    "resn": "THR"
+   },
+   {
+    "fa_rep": 142.76,
+    "chain": "B",
+    "resi": 176,
+    "resn": "GLN"
+   },
+   {
+    "fa_rep": 118.21,
+    "chain": "A",
+    "resi": 112,
+    "resn": "CYS"
+   }
+  ],
+  "annotations": {
+   "W33": {
+    "published": 1069.87,
+    "recomputed": 1069.87,
+    "chain": "A",
+    "rank_in_interface": 1,
+    "exact": true
+   }
+  }
+ }
+}

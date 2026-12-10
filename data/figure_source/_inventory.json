@@ -1,0 +1,4059 @@
+[
+ {
+  "csv": "Fig_1_VHH_Ag_complex_prediction_with_AlphaFold3__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig 1 VHH-Ag complex prediction with AlphaFold3.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 355
+   },
+   {
+    "name": "YColumn",
+    "rows": 355
+   }
+  ]
+ },
+ {
+  "csv": "Fig_1_VHH_Ag_interface_quality__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig 1 VHH-Ag interface quality.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 355
+   },
+   {
+    "name": "YColumn",
+    "rows": 355
+   }
+  ]
+ },
+ {
+  "csv": "Fig_1_VHVL_Ag_complex_prediction_with_AlphaFold3__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig 1 VHVL-Ag complex prediction with AlphaFold3 .pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 190
+   },
+   {
+    "name": "YColumn",
+    "rows": 190
+   }
+  ]
+ },
+ {
+  "csv": "Fig_1_VHVL_Ag_interface_quality__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig 1 VHVL-Ag interface quality.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 190
+   },
+   {
+    "name": "YColumn",
+    "rows": 190
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_MLs_AUC_for_VHH_Ag__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig2 MLs AUC for VHH-Ag.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "KNN",
+    "rows": 1000
+   },
+   {
+    "name": "RandomForest",
+    "rows": 1000
+   },
+   {
+    "name": "GBDT",
+    "rows": 1000
+   },
+   {
+    "name": "Adaboost",
+    "rows": 1000
+   },
+   {
+    "name": "Decision Tree",
+    "rows": 1000
+   },
+   {
+    "name": "Naive Bayes",
+    "rows": 1000
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_MLs_AUC_for_VHVL_Ag__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/20250909_AFilter_data/Fig2/Fig2 MLs AUC for VHVL-Ag.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "KNN",
+    "rows": 1000
+   },
+   {
+    "name": "Adaboost",
+    "rows": 1000
+   },
+   {
+    "name": "RandomForest",
+    "rows": 1000
+   },
+   {
+    "name": "GBDT",
+    "rows": 1000
+   },
+   {
+    "name": "Decision Tree",
+    "rows": 1000
+   },
+   {
+    "name": "Naive Bayes",
+    "rows": 1000
+   }
+  ]
+ },
+ {
+  "csv": "AF3_Hit_Probability_for_VHH__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AF3 Hit Probability for VHH.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "RowTitlesColumn",
+    "rows": 69
+   },
+   {
+    "name": "YColumn",
+    "rows": 69
+   }
+  ]
+ },
+ {
+  "csv": "AF3_Hit_Probability_for_VHVL__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AF3 Hit Probability for VHVL.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "RowTitlesColumn",
+    "rows": 116
+   },
+   {
+    "name": "YColumn",
+    "rows": 116
+   }
+  ]
+ },
+ {
+  "csv": "Ab_dslf_fa13__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_atr__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_dun__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_elec__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_rep__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_sol__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_rep__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_sol__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_lr_bb__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_sr_bb__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_lk_ball_wtd__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_omega__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_p_aa_pp__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_pro_close__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_rama_prepro__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_yhh_planarity__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ab_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_dslf_fa13__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_atr__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_dun__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_elec__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_rep__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_sol__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_rep__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_sol__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_lr_bb__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_sr_bb__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_lk_ball_wtd__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_omega__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_p_aa_pp__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_pro_close__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_rama_prepro__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ag_yhh_planarity__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhh_energies/Ag_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 552
+   },
+   {
+    "name": "Successful",
+    "rows": 179
+   },
+   {
+    "name": "Reality",
+    "rows": 177
+   }
+  ]
+ },
+ {
+  "csv": "Ab_dslf_fa13__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_atr__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_dun__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_elec__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_rep__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_sol__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_rep__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_sol__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_lr_bb__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_sr_bb__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_lk_ball_wtd__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_omega__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_p_aa_pp__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_pro_close__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_rama_prepro__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ab_yhh_planarity__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ab_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_dslf_fa13__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_atr__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_dun__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_elec__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_rep__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_sol__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_rep__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_sol__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_lr_bb__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_sr_bb__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_lk_ball_wtd__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_omega__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_p_aa_pp__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_pro_close__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_rama_prepro__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "Ag_yhh_planarity__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/AFilter paper and fig/vhvl_energies/Ag_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 543
+   },
+   {
+    "name": "Successful",
+    "rows": 71
+   },
+   {
+    "name": "Reality",
+    "rows": 154
+   }
+  ]
+ },
+ {
+  "csv": "vhh_Ag_RMSD__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Ag_RMSD/vhh_Ag_RMSD.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 628
+   },
+   {
+    "name": "Successful",
+    "rows": 386
+   }
+  ]
+ },
+ {
+  "csv": "vhvl_Ag_RMSD__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Ag_RMSD/vhvl_Ag_RMSD.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1007
+   },
+   {
+    "name": "Successful",
+    "rows": 664
+   }
+  ]
+ },
+ {
+  "csv": "Antibody_Antigen_Energy_Importance__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Energy Importance/Antibody-Antigen Energy Importance.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Ab_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "Ag_omega",
+    "rows": 501
+   },
+   {
+    "name": "Ab_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "Ab_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "Ag_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "Ab_omega",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "Ag_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "Ag_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "Ab_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "Ag_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "Ag_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "Ag_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "Ab_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "Ab_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "Ag_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "Ab_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "Ag_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "Ab_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "Ab_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "Ab_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "Ag_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "Ab_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "Ab_hbond_lr_bb",
+    "rows": 501
+   },
+   {
+    "name": "Ag_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "Ag_hbond_lr_bb",
+    "rows": 501
+   }
+  ]
+ },
+ {
+  "csv": "Nanobody_Antigen_Energy_Importance__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Energy Importance/Nanobody-Antigen Energy Importance.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Ab_fa_rep",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_rep",
+    "rows": 500
+   },
+   {
+    "name": "Ab_hbond_bb_sc",
+    "rows": 500
+   },
+   {
+    "name": "Ag_hbond_bb_sc",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_intra_rep",
+    "rows": 500
+   },
+   {
+    "name": "Ab_hbond_sc",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_dun",
+    "rows": 500
+   },
+   {
+    "name": "Ab_omega",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_elec",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_intra_rep",
+    "rows": 500
+   },
+   {
+    "name": "Ab_p_aa_pp",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_dun",
+    "rows": 500
+   },
+   {
+    "name": "Ag_p_aa_pp",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_atr",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_intra_sol",
+    "rows": 500
+   },
+   {
+    "name": "Ag_omega",
+    "rows": 500
+   },
+   {
+    "name": "Ab_lk_ball_wtd",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_sol",
+    "rows": 500
+   },
+   {
+    "name": "Ag_lk_ball_wtd",
+    "rows": 500
+   },
+   {
+    "name": "Ag_hbond_sc",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_atr",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_sol",
+    "rows": 500
+   },
+   {
+    "name": "Ag_fa_elec",
+    "rows": 500
+   },
+   {
+    "name": "Ab_pro_close",
+    "rows": 500
+   },
+   {
+    "name": "Ab_fa_intra_sol",
+    "rows": 500
+   },
+   {
+    "name": "Ag_rama_prepro",
+    "rows": 500
+   },
+   {
+    "name": "Ab_dslf_fa13",
+    "rows": 500
+   },
+   {
+    "name": "Ag_dslf_fa13",
+    "rows": 500
+   },
+   {
+    "name": "Ab_rama_prepro",
+    "rows": 500
+   },
+   {
+    "name": "Ag_pro_close",
+    "rows": 500
+   },
+   {
+    "name": "Ag_yhh_planarity",
+    "rows": 500
+   },
+   {
+    "name": "Ab_yhh_planarity",
+    "rows": 500
+   },
+   {
+    "name": "Ab_hbond_sr_bb",
+    "rows": 500
+   },
+   {
+    "name": "Ab_hbond_lr_bb",
+    "rows": 500
+   },
+   {
+    "name": "Ag_hbond_sr_bb",
+    "rows": 500
+   },
+   {
+    "name": "Ag_hbond_lr_bb",
+    "rows": 500
+   }
+  ]
+ },
+ {
+  "csv": "Fig_1_VHH_Ag_pred__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_1/Fig 1 VHH-Ag pred.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 1170
+   },
+   {
+    "name": "YColumn",
+    "rows": 1170
+   }
+  ]
+ },
+ {
+  "csv": "Fig_1_VHVL_Ag_pred__1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_1/Fig 1 VHVL-Ag pred.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "XColumn",
+    "rows": 1860
+   },
+   {
+    "name": "YColumn",
+    "rows": 1860
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_Abs_CDRs_RMSD_analysis__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_2/Fig2 Abs CDRs RMSD analysis.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   },
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   },
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   },
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   },
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   },
+   {
+    "name": "Failed",
+    "rows": 971
+   },
+   {
+    "name": "Succeed",
+    "rows": 655
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_Nbs_CDRs_RMSD_analysis__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_2/Fig2 Nbs CDRs RMSD analysis.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 583
+   },
+   {
+    "name": "Succeed",
+    "rows": 386
+   },
+   {
+    "name": "Failed",
+    "rows": 583
+   },
+   {
+    "name": "Succeed",
+    "rows": 386
+   },
+   {
+    "name": "Failed",
+    "rows": 583
+   },
+   {
+    "name": "Succeed",
+    "rows": 386
+   }
+  ]
+ },
+ {
+  "csv": "Ab_dslf_fa13__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_atr__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_dun__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_elec__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_rep__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_sol__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_rep__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_sol__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_lr_bb__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_sr_bb__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_lk_ball_wtd__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_omega__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_p_aa_pp__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_pro_close__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_rama_prepro__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ab_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_dslf_fa13__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_atr__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_dun__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_elec__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_rep__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_sol__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_rep__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_sol__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_lr_bb__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_sr_bb__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_lk_ball_wtd__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_omega__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_p_aa_pp__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_pro_close__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_rama_prepro__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ag_yhh_planarity__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/123/Ag_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_yhh_planarity__Data_1_3.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Ab_e/Ab_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 1043
+   },
+   {
+    "name": "Successful",
+    "rows": 685
+   },
+   {
+    "name": "Reality",
+    "rows": 892
+   }
+  ]
+ },
+ {
+  "csv": "Ab_dslf_fa13__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_atr__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_dun__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_elec__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_rep__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_sol__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_rep__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_sol__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_lr_bb__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_sr_bb__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_lk_ball_wtd__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_omega__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_p_aa_pp__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_pro_close__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_rama_prepro__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_yhh_planarity__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ab_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_dslf_fa13__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_atr__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_dun__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_elec__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_rep__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_sol__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_rep__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_sol__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_lr_bb__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_sr_bb__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_lk_ball_wtd__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_omega__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_p_aa_pp__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_pro_close__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_rama_prepro__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_yhh_planarity__Data_1_4.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e/Ag_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_dslf_fa13__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_atr__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_dun__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_elec__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_rep__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_intra_sol__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_rep__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   }
+  ]
+ },
+ {
+  "csv": "Ab_fa_sol__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_lr_bb__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_hbond_sr_bb__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_lk_ball_wtd__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_omega__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_p_aa_pp__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_pro_close__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_rama_prepro__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ab_yhh_planarity__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ab_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_dslf_fa13__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_dslf_fa13.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_atr__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_atr.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_dun__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_dun.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_elec__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_elec.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_rep__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_intra_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_intra_sol__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_intra_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_rep__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_rep.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   }
+  ]
+ },
+ {
+  "csv": "Ag_fa_sol__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_fa_sol.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_lr_bb__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_hbond_lr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_hbond_sr_bb__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_hbond_sr_bb.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_lk_ball_wtd__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_lk_ball_wtd.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_omega__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_omega.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_p_aa_pp__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_p_aa_pp.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_pro_close__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_pro_close.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_rama_prepro__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_rama_prepro.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Ag_yhh_planarity__Data_1_5.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/Fig/Fig_3/Nb_e_2/Ag_yhh_planarity.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Failed",
+    "rows": 696
+   },
+   {
+    "name": "Successful",
+    "rows": 430
+   },
+   {
+    "name": "Reality",
+    "rows": 339
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_MLs_AUC_for_VHH_Ag__1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/MLs/Fig2 MLs AUC for VHH-Ag.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "KNN",
+    "rows": 1000
+   },
+   {
+    "name": "RandomForest",
+    "rows": 1000
+   },
+   {
+    "name": "GBDT",
+    "rows": 1000
+   },
+   {
+    "name": "Adaboost",
+    "rows": 1000
+   },
+   {
+    "name": "Decision Tree",
+    "rows": 1000
+   },
+   {
+    "name": "Naive Bayes",
+    "rows": 1000
+   }
+  ]
+ },
+ {
+  "csv": "Fig2_MLs_AUC_for_VHVL_Ag__1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/MLs/Fig2 MLs AUC for VHVL-Ag.pzfx",
+  "table_title": "\u6570\u636e 1",
+  "columns": [
+   {
+    "name": "KNN",
+    "rows": 1000
+   },
+   {
+    "name": "Adaboost",
+    "rows": 1000
+   },
+   {
+    "name": "RandomForest",
+    "rows": 1000
+   },
+   {
+    "name": "GBDT",
+    "rows": 1000
+   },
+   {
+    "name": "Decision Tree",
+    "rows": 1000
+   },
+   {
+    "name": "Naive Bayes",
+    "rows": 1000
+   }
+  ]
+ },
+ {
+  "csv": "11__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/front/11.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Nanobody",
+    "rows": 11723
+   },
+   {
+    "name": "Antibody",
+    "rows": 10613
+   }
+  ]
+ },
+ {
+  "csv": "22__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/front/22.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Nanobody",
+    "rows": 240
+   },
+   {
+    "name": "Antibody",
+    "rows": 91
+   }
+  ]
+ },
+ {
+  "csv": "33__Data_1.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/front/33.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "Nanobody",
+    "rows": 43
+   },
+   {
+    "name": "Antibody",
+    "rows": 15
+   }
+  ]
+ },
+ {
+  "csv": "Antibody_Antigen_Energy_Importance__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/interface energies/Energy Importance/Antibody-Antigen Energy Importance.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "vhvl_dG",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_omega",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_omega",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_packstat",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ab_hbond_lr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhvl_Ag_hbond_lr_bb",
+    "rows": 501
+   }
+  ]
+ },
+ {
+  "csv": "Nanobody_Antigen_Energy_Importance__Data_1_2.csv",
+  "source": "zip2/AFilter_final_code&data_2/AFilter/interface energies/Energy Importance/Nanobody-Antigen Energy Importance.pzfx",
+  "table_title": "Data 1",
+  "columns": [
+   {
+    "name": "vhh_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhh_dG",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_hbond_bb_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_p_aa_pp",
+    "rows": 501
+   },
+   {
+    "name": "vhh_packstat",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_omega",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_atr",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_elec",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_intra_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_omega",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_dun",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_fa_intra_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_sol",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_fa_rep",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_lk_ball_wtd",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_yhh_planarity",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_rama_prepro",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_hbond_sc",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_pro_close",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_dslf_fa13",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_hbond_sr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ab_hbond_lr_bb",
+    "rows": 501
+   },
+   {
+    "name": "vhh_Ag_hbond_lr_bb",
+    "rows": 501
+   }
+  ]
+ }
+]

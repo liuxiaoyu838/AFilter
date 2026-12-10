@@ -1,0 +1,118 @@
+{
+ "vhh": {
+  "train_rows": 1126,
+  "train_entries": 77,
+  "test_targets": 25,
+  "threshold": 0.2544,
+  "AF3": {
+   "n": 393,
+   "positives": 66,
+   "afilter_auc": 0.775,
+   "afilter_tpr": 78.8,
+   "afilter_fpr": 25.4,
+   "afilter_auc_ci95": [
+    0.635,
+    0.883
+   ],
+   "iptm_auc": 0.8919,
+   "iptm_tpr_at_0.8": 53.0,
+   "iptm_fpr_at_0.8": 9.8
+  },
+  "Boltz-1": {
+   "n": 145,
+   "positives": 10,
+   "afilter_auc": 0.6793,
+   "afilter_tpr": 0.0,
+   "afilter_fpr": 3.0,
+   "afilter_auc_ci95": [
+    0.503,
+    0.847
+   ],
+   "iptm_auc": 0.9304,
+   "iptm_tpr_at_0.8": 100.0,
+   "iptm_fpr_at_0.8": 7.4
+  },
+  "Chai-1": {
+   "n": 145,
+   "positives": 10,
+   "afilter_auc": 0.8933,
+   "afilter_tpr": 20.0,
+   "afilter_fpr": 2.2,
+   "afilter_auc_ci95": [
+    0.823,
+    0.951
+   ],
+   "iptm_auc": 1.0,
+   "iptm_tpr_at_0.8": 100.0,
+   "iptm_fpr_at_0.8": 0.0
+  },
+  "non_AF3_pooled": {
+   "n": 290,
+   "positives": 20,
+   "afilter_auc": 0.7931,
+   "afilter_auc_ci95": [
+    0.669,
+    0.883
+   ],
+   "iptm_auc": 0.9641
+  }
+ },
+ "vhvl": {
+  "train_rows": 1728,
+  "train_entries": 120,
+  "test_targets": 21,
+  "threshold": 0.1625,
+  "AF3": {
+   "n": 363,
+   "positives": 57,
+   "afilter_auc": 0.9145,
+   "afilter_tpr": 98.2,
+   "afilter_fpr": 51.3,
+   "afilter_auc_ci95": [
+    0.801,
+    0.973
+   ],
+   "iptm_auc": 0.9285,
+   "iptm_tpr_at_0.8": 87.7,
+   "iptm_fpr_at_0.8": 13.7
+  },
+  "Boltz-1": {
+   "n": 127,
+   "positives": 5,
+   "afilter_auc": 0.5967,
+   "afilter_tpr": 40.0,
+   "afilter_fpr": 29.5,
+   "afilter_auc_ci95": [
+    0.522,
+    0.676
+   ],
+   "iptm_auc": 0.8623,
+   "iptm_tpr_at_0.8": 40.0,
+   "iptm_fpr_at_0.8": 14.8
+  },
+  "Chai-1": {
+   "n": 118,
+   "positives": 1,
+   "afilter_auc": 0.1624,
+   "afilter_tpr": 0.0,
+   "afilter_fpr": 27.4,
+   "afilter_auc_ci95": [
+    0.1,
+    0.261
+   ],
+   "iptm_auc": 0.9573,
+   "iptm_tpr_at_0.8": 100.0,
+   "iptm_fpr_at_0.8": 8.5
+  },
+  "non_AF3_pooled": {
+   "n": 245,
+   "positives": 6,
+   "afilter_auc": 0.5091,
+   "afilter_auc_ci95": [
+    0.162,
+    0.605
+   ],
+   "iptm_auc": 0.8877
+  }
+ }
+}

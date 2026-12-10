@@ -1,0 +1,96 @@
+{
+ "vhh": {
+  "AF3": {
+   "targets": 7,
+   "afilter_raw": {
+    "top1": 71.4,
+    "within_target_auc": 0.5
+   },
+   "afilter_z": {
+    "top1": 71.4,
+    "within_target_auc": 0.798
+   },
+   "iptm": {
+    "top1": 71.4,
+    "within_target_auc": 0.607
+   }
+  },
+  "Boltz-1": {
+   "targets": 2,
+   "afilter_raw": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "afilter_z": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "iptm": {
+    "top1": 100.0,
+    "within_target_auc": null
+   }
+  },
+  "Chai-1": {
+   "targets": 2,
+   "afilter_raw": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "afilter_z": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "iptm": {
+    "top1": 100.0,
+    "within_target_auc": null
+   }
+  }
+ },
+ "vhvl": {
+  "AF3": {
+   "targets": 6,
+   "afilter_raw": {
+    "top1": 66.7,
+    "within_target_auc": 0.504
+   },
+   "afilter_z": {
+    "top1": 83.3,
+    "within_target_auc": 0.922
+   },
+   "iptm": {
+    "top1": 100.0,
+    "within_target_auc": 1.0
+   }
+  },
+  "Boltz-1": {
+   "targets": 1,
+   "afilter_raw": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "afilter_z": {
+    "top1": 100.0,
+    "within_target_auc": null
+   },
+   "iptm": {
+    "top1": 100.0,
+    "within_target_auc": null
+   }
+  },
+  "Chai-1": {
+   "targets": 1,
+   "afilter_raw": {
+    "top1": 0.0,
+    "within_target_auc": 0.667
+   },
+   "afilter_z": {
+    "top1": 100.0,
+    "within_target_auc": 1.0
+   },
+   "iptm": {
+    "top1": 0.0,
+    "within_target_auc": 0.333
+   }
+  }
+ }
+}

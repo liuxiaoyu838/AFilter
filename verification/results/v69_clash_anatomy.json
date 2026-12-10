@@ -1,0 +1,382 @@
+{
+ "vhh": {
+  "native": {
+   "structures": 12,
+   "pairs_over_0p4": {
+    "n": 12,
+    "median": 1.0,
+    "mean": 0.75,
+    "p90": 1
+   },
+   "pairs_over_0p8": {
+    "n": 12,
+    "median": 0.0,
+    "mean": 0.0,
+    "p90": 0
+   },
+   "worst_overlap_A": {
+    "n": 12,
+    "median": 0.426,
+    "mean": 0.288,
+    "p90": 0.497
+   },
+   "frac_structures_with_a_severe_overlap": 0.0,
+   "severe_pair_composition": {},
+   "top_Ab_residues": [],
+   "top_Ag_residues": []
+  },
+  "correct": {
+   "structures": 40,
+   "pairs_over_0p4": {
+    "n": 40,
+    "median": 3.0,
+    "mean": 3.05,
+    "p90": 5
+   },
+   "pairs_over_0p8": {
+    "n": 40,
+    "median": 0.0,
+    "mean": 0.475,
+    "p90": 1
+   },
+   "worst_overlap_A": {
+    "n": 40,
+    "median": 0.613,
+    "mean": 0.667,
+    "p90": 0.954
+   },
+   "frac_structures_with_a_severe_overlap": 35.0,
+   "severe_pair_composition": {
+    "sc-bb": 14,
+    "sc-sc": 5
+   },
+   "top_Ab_residues": [
+    [
+     "ARG",
+     12
+    ],
+    [
+     "TYR",
+     7
+    ]
+   ],
+   "top_Ag_residues": [
+    [
+     "ILE",
+     10
+    ],
+    [
+     "GLU",
+     5
+    ],
+    [
+     "VAL",
+     2
+    ],
+    [
+     "SER",
+     2
+    ]
+   ]
+  },
+  "wrong": {
+   "structures": 137,
+   "pairs_over_0p4": {
+    "n": 137,
+    "median": 10,
+    "mean": 13.562,
+    "p90": 25
+   },
+   "pairs_over_0p8": {
+    "n": 137,
+    "median": 2,
+    "mean": 4.08,
+    "p90": 9
+   },
+   "worst_overlap_A": {
+    "n": 137,
+    "median": 1.066,
+    "mean": 1.111,
+    "p90": 1.602
+   },
+   "frac_structures_with_a_severe_overlap": 80.3,
+   "severe_pair_composition": {
+    "sc-sc": 266,
+    "bb-bb": 32,
+    "sc-bb": 136,
+    "bb-sc": 125
+   },
+   "top_Ab_residues": [
+    [
+     "TRP",
+     113
+    ],
+    [
+     "TYR",
+     94
+    ],
+    [
+     "ARG",
+     79
+    ],
+    [
+     "THR",
+     44
+    ],
+    [
+     "PHE",
+     36
+    ],
+    [
+     "SER",
+     28
+    ]
+   ],
+   "top_Ag_residues": [
+    [
+     "TYR",
+     95
+    ],
+    [
+     "PHE",
+     90
+    ],
+    [
+     "ASP",
+     55
+    ],
+    [
+     "GLU",
+     49
+    ],
+    [
+     "ARG",
+     45
+    ],
+    [
+     "TRP",
+     43
+    ]
+   ]
+  },
+  "fa_rep_vs_own_sidechain_rmsd_in_correct_poses": {
+   "n": 1671,
+   "pearson_r": 0.17,
+   "mean_fa_rep_by_rmsd_bin": {
+    ">2": 4.528,
+    "1-2": 3.402,
+    "0-0.5": 2.626,
+    "0.5-1": 2.657
+   },
+   "n_by_bin": {
+    ">2": 229,
+    "1-2": 327,
+    "0-0.5": 964,
+    "0.5-1": 151
+   }
+  }
+ },
+ "vhvl": {
+  "native": {
+   "structures": 11,
+   "pairs_over_0p4": {
+    "n": 11,
+    "median": 1,
+    "mean": 1.545,
+    "p90": 3
+   },
+   "pairs_over_0p8": {
+    "n": 11,
+    "median": 0,
+    "mean": 0.0,
+    "p90": 0
+   },
+   "worst_overlap_A": {
+    "n": 11,
+    "median": 0.421,
+    "mean": 0.465,
+    "p90": 0.689
+   },
+   "frac_structures_with_a_severe_overlap": 0.0,
+   "severe_pair_composition": {},
+   "top_Ab_residues": [],
+   "top_Ag_residues": []
+  },
+  "correct": {
+   "structures": 105,
+   "pairs_over_0p4": {
+    "n": 105,
+    "median": 6,
+    "mean": 5.829,
+    "p90": 9
+   },
+   "pairs_over_0p8": {
+    "n": 105,
+    "median": 0,
+    "mean": 0.448,
+    "p90": 1
+   },
+   "worst_overlap_A": {
+    "n": 105,
+    "median": 0.726,
+    "mean": 0.753,
+    "p90": 0.978
+   },
+   "frac_structures_with_a_severe_overlap": 33.3,
+   "severe_pair_composition": {
+    "sc-sc": 25,
+    "bb-sc": 11,
+    "sc-bb": 8,
+    "bb-bb": 3
+   },
+   "top_Ab_residues": [
+    [
+     "TYR",
+     25
+    ],
+    [
+     "ASP",
+     6
+    ],
+    [
+     "GLN",
+     5
+    ],
+    [
+     "GLU",
+     3
+    ],
+    [
+     "GLY",
+     2
+    ],
+    [
+     "SER",
+     2
+    ]
+   ],
+   "top_Ag_residues": [
+    [
+     "ARG",
+     10
+    ],
+    [
+     "ASP",
+     9
+    ],
+    [
+     "GLU",
+     8
+    ],
+    [
+     "TYR",
+     6
+    ],
+    [
+     "LYS",
+     4
+    ],
+    [
+     "SER",
+     3
+    ]
+   ]
+  },
+  "wrong": {
+   "structures": 60,
+   "pairs_over_0p4": {
+    "n": 60,
+    "median": 11.0,
+    "mean": 12.667,
+    "p90": 21
+   },
+   "pairs_over_0p8": {
+    "n": 60,
+    "median": 2.0,
+    "mean": 2.8,
+    "p90": 5
+   },
+   "worst_overlap_A": {
+    "n": 60,
+    "median": 1.022,
+    "mean": 1.056,
+    "p90": 1.433
+   },
+   "frac_structures_with_a_severe_overlap": 83.3,
+   "severe_pair_composition": {
+    "sc-sc": 103,
+    "bb-sc": 32,
+    "bb-bb": 5,
+    "sc-bb": 28
+   },
+   "top_Ab_residues": [
+    [
+     "TYR",
+     85
+    ],
+    [
+     "ARG",
+     14
+    ],
+    [
+     "ILE",
+     13
+    ],
+    [
+     "ASN",
+     9
+    ],
+    [
+     "HIS",
+     9
+    ],
+    [
+     "GLY",
+     7
+    ]
+   ],
+   "top_Ag_residues": [
+    [
+     "ARG",
+     33
+    ],
+    [
+     "TYR",
+     33
+    ],
+    [
+     "PHE",
+     19
+    ],
+    [
+     "TRP",
+     14
+    ],
+    [
+     "SER",
+     9
+    ],
+    [
+     "ASP",
+     9
+    ]
+   ]
+  },
+  "fa_rep_vs_own_sidechain_rmsd_in_correct_poses": {
+   "n": 5889,
+   "pearson_r": 0.136,
+   "mean_fa_rep_by_rmsd_bin": {
+    "0-0.5": 3.181,
+    "1-2": 3.563,
+    "0.5-1": 4.552,
+    ">2": 5.835
+   },
+   "n_by_bin": {
+    "0-0.5": 3091,
+    "1-2": 1460,
+    "0.5-1": 642,
+    ">2": 696
+   }
+  }
+ }
+}

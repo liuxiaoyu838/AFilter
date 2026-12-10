@@ -1,0 +1,160 @@
+{
+ "vhh": {
+  "afilter_deployed": {
+   "auc": 0.9885,
+   "acc": 95.42,
+   "tpr": 91.11,
+   "fpr": 2.22
+  },
+  "afilter_full_train": {
+   "auc": 0.9546,
+   "acc": 85.17,
+   "tpr": 89.38,
+   "fpr": 15.73
+  },
+  "afilter_af3_train": {
+   "auc": 0.9589,
+   "acc": 87.84,
+   "tpr": 88.89,
+   "fpr": 12.27
+  },
+  "combined": {
+   "auc": 0.9767,
+   "acc": 90.65,
+   "tpr": 88.68,
+   "fpr": 8.6
+  },
+  "iptm_abag_max": {
+   "auc": 0.9758,
+   "acc": 94.42,
+   "tpr": 91.83,
+   "fpr": 4.31
+  },
+  "iptm_abag_mean": {
+   "auc": 0.9758,
+   "acc": 94.42,
+   "tpr": 91.83,
+   "fpr": 4.31
+  },
+  "iptm_global": {
+   "auc": 0.9747,
+   "acc": 94.42,
+   "tpr": 91.83,
+   "fpr": 4.31
+  },
+  "ptm": {
+   "auc": 0.9379,
+   "acc": 86.62,
+   "tpr": 88.89,
+   "fpr": 13.82
+  },
+  "ranking_score": {
+   "auc": 0.9671,
+   "acc": 91.55,
+   "tpr": 91.67,
+   "fpr": 7.96
+  },
+  "fraction_disordered": {
+   "auc": 0.5484,
+   "acc": 40.71,
+   "tpr": 85.71,
+   "fpr": 82.74
+  },
+  "has_clash": {
+   "auc": 0.5,
+   "acc": 66.16,
+   "tpr": 0.0,
+   "fpr": 0.0
+  },
+  "iptm_at_0.8_fixed": {
+   "acc": 89.35,
+   "tpr": 77.92,
+   "fpr": 4.32
+  },
+  "n_test_pool": 216,
+  "n_entries": 72,
+  "train_rows_median": [
+   1118,
+   798
+  ]
+ },
+ "vhvl": {
+  "afilter_deployed": {
+   "auc": 0.9537,
+   "acc": 87.22,
+   "tpr": 88.57,
+   "fpr": 14.04
+  },
+  "afilter_full_train": {
+   "auc": 0.9011,
+   "acc": 79.01,
+   "tpr": 88.6,
+   "fpr": 25.62
+  },
+  "afilter_af3_train": {
+   "auc": 0.9098,
+   "acc": 81.75,
+   "tpr": 88.57,
+   "fpr": 22.41
+  },
+  "combined": {
+   "auc": 0.9263,
+   "acc": 84.66,
+   "tpr": 88.64,
+   "fpr": 17.16
+  },
+  "iptm_abag_max": {
+   "auc": 0.9384,
+   "acc": 87.78,
+   "tpr": 88.64,
+   "fpr": 12.65
+  },
+  "iptm_abag_mean": {
+   "auc": 0.9499,
+   "acc": 88.41,
+   "tpr": 89.29,
+   "fpr": 11.27
+  },
+  "iptm_global": {
+   "auc": 0.8536,
+   "acc": 77.0,
+   "tpr": 89.53,
+   "fpr": 27.79
+  },
+  "ptm": {
+   "auc": 0.843,
+   "acc": 77.83,
+   "tpr": 89.47,
+   "fpr": 27.57
+  },
+  "ranking_score": {
+   "auc": 0.8465,
+   "acc": 77.28,
+   "tpr": 89.29,
+   "fpr": 27.21
+  },
+  "fraction_disordered": {
+   "auc": 0.4532,
+   "acc": 35.39,
+   "tpr": 87.1,
+   "fpr": 91.8
+  },
+  "has_clash": {
+   "auc": 0.5,
+   "acc": 67.41,
+   "tpr": 0.0,
+   "fpr": 0.0
+  },
+  "iptm_at_0.8_fixed": {
+   "acc": 86.5,
+   "tpr": 65.98,
+   "fpr": 4.21
+  },
+  "n_test_pool": 311,
+  "n_entries": 114,
+  "train_rows_median": [
+   2078,
+   1220
+  ]
+ }
+}

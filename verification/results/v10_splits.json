@@ -1,0 +1,50 @@
+{
+ "vhh": {
+  "valid_rows": 278,
+  "valid_labels": {
+   "0": 139,
+   "1": 139
+  },
+  "train_rows": 1172,
+  "train_labels": {
+   "0": 557,
+   "1": 615
+  },
+  "valid_pairs": 142,
+  "train_pairs": 339,
+  "pct_valid_pairs_also_in_train": 58.5,
+  "identifiers_in_both": 0,
+  "valid_positives_by_source": {
+   "experimental": 62,
+   "AF3": 77
+  },
+  "pct_valid_positives_experimental": 44.6,
+  "valid_negatives_by_source": {
+   "AF3": 139
+  }
+ },
+ "vhvl": {
+  "valid_rows": 428,
+  "valid_labels": {
+   "0": 214,
+   "1": 214
+  },
+  "train_rows": 2120,
+  "train_labels": {
+   "0": 855,
+   "1": 1265
+  },
+  "valid_pairs": 227,
+  "train_pairs": 817,
+  "pct_valid_pairs_also_in_train": 51.1,
+  "identifiers_in_both": 11,
+  "valid_positives_by_source": {
+   "experimental": 117,
+   "AF3": 97
+  },
+  "pct_valid_positives_experimental": 54.7,
+  "valid_negatives_by_source": {
+   "AF3": 214
+  }
+ }
+}

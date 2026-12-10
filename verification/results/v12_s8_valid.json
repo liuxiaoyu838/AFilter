@@ -1,0 +1,57 @@
+{
+ "sklearn": "1.0.2",
+ "vhh": {
+  "n_features": 10,
+  "features": [
+   "vhh_Ab_fa_rep",
+   "vhh_Ag_fa_rep",
+   "vhh_Ab_hbond_bb_sc",
+   "vhh_Ag_hbond_bb_sc",
+   "vhh_Ab_omega",
+   "vhh_Ag_fa_dun",
+   "vhh_Ab_fa_intra_rep",
+   "vhh_Ag_p_aa_pp",
+   "vhh_Ab_hbond_sc",
+   "vhh_Ag_omega"
+  ],
+  "threshold": 0.5171800767365146,
+  "rows": 278,
+  "TP": 135,
+  "TN": 137,
+  "FP": 2,
+  "FN": 4,
+  "accuracy": 97.84,
+  "TPR": 97.12,
+  "FPR": 1.44,
+  "archived_TN": 137,
+  "archived_TP": 135,
+  "matches_archive": true
+ },
+ "vhvl": {
+  "n_features": 10,
+  "features": [
+   "vhvl_Ab_fa_rep",
+   "vhvl_Ag_fa_rep",
+   "vhvl_Ag_omega",
+   "vhvl_Ab_hbond_sc",
+   "vhvl_Ab_omega",
+   "vhvl_Ab_hbond_bb_sc",
+   "vhvl_Ab_fa_intra_rep",
+   "vhvl_Ab_fa_dun",
+   "vhvl_Ab_fa_elec",
+   "vhvl_Ag_hbond_sc"
+  ],
+  "threshold": 0.6109237407679617,
+  "rows": 428,
+  "TP": 198,
+  "TN": 198,
+  "FP": 16,
+  "FN": 16,
+  "accuracy": 92.52,
+  "TPR": 92.52,
+  "FPR": 7.48,
+  "archived_TN": 198,
+  "archived_TP": 198,
+  "matches_archive": true
+ }
+}
